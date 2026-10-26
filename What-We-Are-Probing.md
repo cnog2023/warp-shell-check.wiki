@@ -9,17 +9,16 @@ Every claim under test is quoted with its location in [CLAIMS.md](https://github
 | C1 | The critique: the construction is not a solution of Einstein's equations, by Appendix B | Result: the derivation imposes a condition the code never uses; the elementary objection stands and the paper concedes it. Awaiting the authors' reply |
 | C2 | The paper: radial pressure equals the input; tangential pressure spikes at the inner wall | Result: confirmed and sized, 0.194 of rho0 |
 | C3 | The paper: every pressure stays below the energy density | Result: true at the authors' setting, margin 2.6; fails for walls sharper than about 2 m |
-| C4 | WarpFactory's sampled observer check is sufficient | Open; Part 2 |
-| C5 | A shift of 0.02 satisfies all four energy conditions | Partial; the full sampled check is in the running computation |
+| C4 | WarpFactory's sampled observer check is sufficient | Partial: 100 directions find the threshold where 4000 do, but underestimate a violation's depth by about two; warpax's exact tests in Part 2 |
+| C5 | A shift of 0.02 satisfies all four energy conditions | Result, WarpFactory side: it does, at the noise floor; the ceiling is 0.030 to 0.033, and 0.09 to 0.10 times the compactness in general |
+| C9 | WarpFactory's four condition maps are evaluated consistently | Result: the Null and Weak maps use the coordinate metric where the Dominant and Strong use Minkowski; spurious violations above the paper's point, none at it |
 | C6 | The "comoving frame" obtained by a Galilean transformation is legitimate | Open; interpretive |
 | C7 | The shell is "stable" | Partial: equilibrium by construction; no stability analysis exists; what could supply the stress is the swarm question |
 | C8 | The pressure step integrates the TOV equation | Result: the code uses a solid-sphere closed form instead |
 
-## Running now: Part 1
+## Part 1, done 26 October
 
-**How much shift can the shell carry, and how does that fall with compactness?** The paper's remedy for its stress problem is a larger, less compact shell; the remedy is only interesting if such a shell can still carry a meaningful shift. In GitHub's runners WarpFactory is building the shell at four compactnesses, from the paper's one third down to one hundredth, forming the warp metric at six shift values from zero to 0.16, and running the authors' own energy-condition check, one hundred observer directions times ten speeds, on each. The output is a table of the first failing shift against compactness and the margins behind it. Expectation, stated before the data: the allowed shift falls roughly in proportion to the compactness, which would mean a shell made of anything real carries a shift measured in centimetres per second.
-
-The same export will say whether the warp shell's full stress-energy, momentum included, could still be produced by a swarm of orbiting particles, which is the second half of the counter-rotation question.
+**How much shift can the shell carry, and how does that fall with compactness?** The expectation stated here before the data was that the allowed shift falls in proportion to the compactness. It does: between 0.09 and 0.10 times the compactness at every value tested, by three independent readings, which puts a graphene-strength shell at centimetres per second. The warp shell's stress-energy is swarm-realisable exactly as far as it is Type I, so the swarm's ceiling is the same. Details in [Findings](Findings), section 9; register rows C4, C5 and the new C9 updated.
 
 ## Next parts
 

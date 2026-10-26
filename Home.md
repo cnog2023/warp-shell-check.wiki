@@ -12,7 +12,9 @@ This project measures it. Everything here can be rerun from the [repository](htt
 - That stress is about **a billion times** beyond what the strongest known material can bear relative to its own energy density, and the paper's remedy, a larger and less compact shell, buys relief only in proportion to the compactness. [Findings](Findings), section 6.
 - The critique's central derivation imposes a boundary condition the authors' code never uses, and gets the sign of the inner pressure wrong. Its broader objection, that no matter model is named, stands. [Findings](Findings), section 2.
 - A matter model that needs no material at all does exist: a swarm of orbiting particles, the continuum version of counter-rotating rings. It makes the physics consistent and the engineering no closer. [Findings](Findings), section 7.
-- Running now: how much warp shift the shell can carry as its compactness falls. [What we are probing](What-We-Are-Probing).
+- The warp shift the shell can carry is **proportional to its compactness**, about a tenth of it, by three independent readings; the paper's 0.02 passes, with a ceiling of 0.030 to 0.033. Combined with the strength law, a shell made of the strongest known material could carry a shift of centimetres per second. [Findings](Findings), section 9.
+- Two defects in the authors' toolkit were found along the way: its energy-condition sampling demands a GPU, and two of its four condition maps lower indices with the wrong metric, which makes them fail about 1.5 times too early above the paper's own point. The published figures are unaffected. [Findings](Findings), section 8.
+- Next, on Carlos's word: the same conditions with warpax's exact tests. [What we are probing](What-We-Are-Probing).
 
 ![The static shell: energy density, radial and tangential pressure, with the 3D solver's dots on the 1D curve](https://raw.githubusercontent.com/cnog2023/warp-shell-check/main/work/shell/hoop_stress.png)
 

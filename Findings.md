@@ -78,8 +78,28 @@ Could rotation hold the shell up instead of material strength? One spinning shel
 
 The authors' own stress state can be produced by a swarm only if the pressures obey a stricter condition than the one the paper checks; at their smoothing it passes with margin 0.15 while demanding particles at 0.92 c at the inner wall, and a wall a quarter sharper cannot be produced by any swarm. The inner-wall stress spike turns out to be a feature of the construction's isotropic starting guess, not of the problem. Two Jupiters orbiting at half light speed inside a 20 m shell is impossible logistics rather than impossible material; the physics becomes consistent, the engineering no closer. Source: `work/notes/06-counter-rotation.md`, `work/shell/einstein_cluster.py`.
 
+## 9. How much shift the shell can carry, and how that falls with compactness
+
+The paper's remedy for its stress problem is a larger, less compact shell. The remedy is only interesting if such a shell can still carry a meaningful warp shift, so we built the shell at four compactnesses, from the paper's one third down to one hundredth, formed the warp metric at eleven shift values each, and ran three independent checks on every case: WarpFactory's own sampled dominant condition, a direct null check over four thousand directions, and the swarm realisability test.
+
+| Compactness | First failing shift, all three readings | In units of compactness |
+|---|---|---|
+| 1/3, the paper | between 0.030 and 0.033 | 0.09 to 0.10 |
+| 1/10 | between 0.0090 and 0.0100 | 0.09 to 0.10 |
+| 1/30 | between 0.0030 and 0.0033 | 0.09 to 0.10 |
+| 1/100 | between 0.0009 and 0.0010 | 0.09 to 0.10 |
+
+**The allowed shift is about a tenth of the compactness.** The reason is structural: the shift's momentum density is set by the geometry of the shift profile and grows linearly with the shift, while the energy density that has to carry it is set by the mass. Failure arrives where the momentum density reaches the local energy density, and at that point the stress-energy loses its timelike eigenvector, so the dominant condition, the null condition and the swarm test fail together. The paper's 0.02 passes with every margin at the numerical noise floor; its footnote that 0.02 "is likely not an upper limit" is right by a factor of about 1.6.
+
+Put together with section 6, where the required strength was 0.76 times the compactness: a shell whose material sustains a strength-to-energy ratio s can carry a shift of about 0.13 s. For graphene that is 8e-11, roughly 2.5 centimetres per second. The swarm of section 7 needs no strength and is limited instead by orbital stability near compactness one third, so its ceiling is the paper's, about 0.03, at the paper's two Jupiter masses. Source: `work/matrix/RESULTS.md`.
+
+![Margins collapse onto one curve against shift over compactness; the ceiling scales with compactness](https://raw.githubusercontent.com/cnog2023/warp-shell-check/main/work/matrix/matrix_fine.png)
+
 ## 8. Incidental findings worth recording
 
+- WarpFactory's energy-condition sampling demands a GPU as shipped (`getEvenPointsOnSphere(..., 1)`, flag hard-coded) and fails on any machine without one; a one-token shadow copy fixes it.
+- WarpFactory's Null and Weak condition maps lower the indices of the frame tensor with the coordinate metric, while its Dominant and Strong maps use the Minkowski metric, which is the consistent choice. A NumPy replica reproduces its Null map to one part in 10^16 and, with Minkowski, the spurious violations vanish. At the paper's own point the maps show no violation, so the published figures stand; above it they fail about 1.5 times too early. A one-line fix, to be reported upstream with the replica. Source: `work/matrix/verify_null_bug.py`.
+- One hundred observer directions locate the first failing shift where four thousand do, but underestimate a violation's depth by about a factor two.
 - WarpFactory needs the Parallel Computing Toolbox even on the CPU path and the Curve Fitting Toolbox for the shell; neither is in its README.
 - The authors' example runs on a "cartoon" grid, 300 by 300 cells at 0.2 m but only 5 cells deep, so only the central plane has a complete stencil. We kept that configuration so the numbers are theirs.
 - The two outermost grid cells on every line carry nonsense stresses in vacuum, the stencil artefact the authors say to drop; they are the largest numbers in the raw export.
