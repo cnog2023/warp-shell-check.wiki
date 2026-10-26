@@ -1,0 +1,1 @@
+warp-shell-check · MIT licence · Carlos Nogueira with Claude Code · not affiliated with Applied Physics, the critique's authors, warpax or Anthropic's research · every number here names its source file in the [repository](https://github.com/cnog2023/warp-shell-check)

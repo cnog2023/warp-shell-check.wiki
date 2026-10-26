@@ -1,1 +1,33 @@
-Initialising the wiki. The full pages follow by push within the hour.
+# warp-shell-check
+
+**An independent, reproducible check of the "physical warp drive" shell of Fuchs et al. (2024), using the authors' own toolkit and an independent one, by a hobbyist and an AI.**
+
+In 2024 a team at Applied Physics published a warp-drive spacetime they called physical: a shell of ordinary matter with a small "warp" shift inside, satisfying all the energy conditions. In February 2026 three relativists published a 33-page critique saying the construction is not even a solution of Einstein's equations. A third researcher built a toolkit that could decide the matter and wrote that his tests did not. Nobody had published the one number the dispute turns on: **what matter does the shell actually require?**
+
+This project measures it. Everything here can be rerun from the [repository](https://github.com/cnog2023/warp-shell-check).
+
+## Where things stand (26 October 2026)
+
+- The shell, built with the authors' own code at their own settings, is held up by a tangential compression of about **a fifth of its peak energy density**, concentrated in the inner wall. Two independent computations agree to one part in ten thousand. [Findings](Findings), section 4.
+- That stress is about **a billion times** beyond what the strongest known material can bear relative to its own energy density, and the paper's remedy, a larger and less compact shell, buys relief only in proportion to the compactness. [Findings](Findings), section 6.
+- The critique's central derivation imposes a boundary condition the authors' code never uses, and gets the sign of the inner pressure wrong. Its broader objection, that no matter model is named, stands. [Findings](Findings), section 2.
+- A matter model that needs no material at all does exist: a swarm of orbiting particles, the continuum version of counter-rotating rings. It makes the physics consistent and the engineering no closer. [Findings](Findings), section 7.
+- Running now: how much warp shift the shell can carry as its compactness falls. [What we are probing](What-We-Are-Probing).
+
+![The static shell: energy density, radial and tangential pressure, with the 3D solver's dots on the 1D curve](https://raw.githubusercontent.com/cnog2023/warp-shell-check/main/work/shell/hoop_stress.png)
+
+## Pages
+
+- [The question](The-Question): the story so far, for someone who has never heard of a warp shell.
+- [How we work](How-We-Work): the rules, the tools, the plan, and who does what.
+- [Findings](Findings): every result so far, with the numbers and where they come from.
+- [What we are probing](What-We-Are-Probing): the open claims, the running computation, the next parts.
+- [Glossary](Glossary): the dozen terms that keep coming up.
+
+## Who
+
+Carlos Nogueira, a software engineer in Frankfurt and a lifelong science-fiction reader, gives the time, the project planning and the compute budget. Claude Code (Anthropic's Fable model) does the reading, the calculations and most of the writing; Carlos reads, decides and signs everything that leaves the project. Neither has any affiliation with Anthropic's research, with Applied Physics, with the critique's authors or with the warpax project. It is a hobby, done carefully.
+
+## Rules we hold ourselves to
+
+A claim is quoted and located before it is tested. Every headline number is computed twice, by different means. Every number in these pages names the file it came from in the repository. Both sides of the dispute are quoted the same way, and everything will be sent to them before it is called finished.
