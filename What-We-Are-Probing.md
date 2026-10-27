@@ -7,14 +7,15 @@ Every claim under test is quoted with its location in [CLAIMS.md](https://github
 | | Claim | Status |
 |---|---|---|
 | C1 | The critique: the construction is not a solution of Einstein's equations, by Appendix B | Result: the derivation imposes a condition the code never uses; the elementary objection stands and the paper concedes it. Awaiting the authors' reply |
-| C2 | The paper: radial pressure equals the input; tangential pressure spikes at the inner wall | Result: confirmed and sized, 0.194 of rho0 |
+| C2 | The paper: radial pressure equals the input; tangential pressure spikes at the inner wall | Result: confirmed and sized, 0.194 of rho0 at the live script's smoothing, 0.212 at the figures' (Part 3) |
 | C3 | The paper: every pressure stays below the energy density | Result: true at the authors' setting, margin 2.6; fails for walls sharper than about 2 m |
 | C4 | WarpFactory's sampled observer check is sufficient | Closed: it finds every failing case and the same threshold as warpax's exact check, but misses 5 to 66 percent of the violating cells at the first failing shift, 1 to 5 percent beyond it, 0.1 percent when the violation is deep; the "factor two" in depth was a normalisation, the real shortfall is 7 percent at the paper's compactness |
 | C5 | A shift of 0.02 satisfies all four energy conditions | Closed, both toolkits: it does, for every observer, with every margin at the noise floor; the ceiling is 0.030 to 0.033, and 0.09 to 0.10 times the compactness in general |
 | C9 | WarpFactory's four condition maps are evaluated consistently | Result: the Null and Weak maps use the coordinate metric where the Dominant and Strong use Minkowski; spurious violations above the paper's point, none at it |
 | C6 | The "comoving frame" obtained by a Galilean transformation is legitimate | Open; interpretive |
 | C7 | The shell is "stable" | Partial: equilibrium by construction; no stability analysis exists; what could supply the stress is the swarm question |
-| C8 | The pressure step integrates the TOV equation | Result: the code uses a solid-sphere closed form instead |
+| C8 | The pressure step integrates the TOV equation | Result: the code uses a solid-sphere closed form instead, and so does the paper's own Figure 4 |
+| C10 | The published live script is the configuration behind the paper's figures | Result: the figures were smoothed 12 percent less, at the ratio 1.72 the paper states rather than the code's 1.79, and sampled every 2 mm; every amplitude difference follows. A question for the authors |
 
 ## Part 1, done 26 October
 
@@ -24,15 +25,18 @@ Every claim under test is quoted with its location in [CLAIMS.md](https://github
 
 **Does an exact test agree with the sampled one?** warpax's S-lemma margins, every observer at once, were run on the same stress-energy at the same 57,000 cells per case, 68 cases, by two independent routes that agree to one part in 10^15. They put the first failing shift where Part 1 did, between 0.09 and 0.10 times the compactness, for each of the four conditions, and pass the paper's 0.02 for every observer. The sampled check misses cells only on the shallow rim of a violating region, 5 to 66 percent of them at the first failing shift and almost none once the violation is deep. On the way we found that the "factor two" in depth reported after Part 1 was a normalisation of WarpFactory's null vectors, and corrected it. Details in [Findings](Findings), section 10; register rows C4 and C5 closed.
 
+## Part 3, done 27 October
+
+**Do we get the paper's pictures?** The paper's Figures 4 to 10 were put next to ours from the same export: the same picture in every panel. Reading the paper's curves exactly off the PDF showed its amplitudes 1 to 11 percent above ours, growing with the sharpness of the feature, and the construction's replica traced all of it to the figures having been made with a smoothing 12 percent narrower than the published live script's, at the span ratio the paper states rather than the one the code carries. With that smoothing the replica reproduces the paper's hoop-stress spike to 0.07 percent. Details in [Findings](Findings), section 11; register row C10 added, C2 and C8 extended. Carlos's "same picture" verdict per pair is still to be entered.
+
 ## Next parts
 
-- **Part 3.** The paper's figures 6, 8 and 9 side by side with ours. Closes the reproduction step.
 - **Part 4.** The report, sent to Applied Physics, to Barzegar, Buchert and Vigneron, and to An T. Le with a comment window before anything is called finished; then a Zenodo DOI.
 
 ## Questions we will put to the people involved
 
 - To the critique's authors: is your condition a(R1) = 0 meant as a junction condition or as a normalisation? With the lapse normalised at infinity the cavity clock runs at 0.76; what remains of equation (B.6)?
-- To the paper's authors: the code's pressure step is a solid-sphere closed form rather than the integration the text describes; intended as an equivalent initial guess? And is the W1 live script the exact configuration behind the paper's figures?
+- To the paper's authors: the code's pressure step is a solid-sphere closed form rather than the integration the text describes, and your Figure 4 shows the closed form; intended as an equivalent initial guess? And your Figures 4 to 10 fit smoothing spans of 6100 and 3540 samples, ratio 1.72 as your footnote says, sampled every 2 mm through the centre, where the published W1 live script uses 7160 and 4000, ratio 1.79, on 0.2 m cells: which settings produced the figures?
 - To An T. Le: may we quote your four-sentence statement of the hollow-shell impossibility, and have you computed the anisotropy of your own reimplementation of the shell?
 
 ## What would change our mind
