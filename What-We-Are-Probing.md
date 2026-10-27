@@ -6,7 +6,7 @@ Every claim under test is quoted with its location in [CLAIMS.md](https://github
 
 | | Claim | Status |
 |---|---|---|
-| C1 | The critique: the construction is not a solution of Einstein's equations, by Appendix B | Result: the derivation imposes a condition the code never uses; the elementary objection stands and the paper concedes it. Awaiting the authors' reply |
+| C1 | The critique: the construction is not a solution of Einstein's equations, by Appendix B | Result: the derivation imposes a condition the code never uses; the elementary objection stands and the paper concedes it. The critique's authors replied on 27 October that the condition is an imprecision, removed in a revision to appear within weeks, and that the broader message of Error 18 stands |
 | C2 | The paper: radial pressure equals the input; tangential pressure spikes at the inner wall | Result: confirmed and sized, 0.194 of rho0 at the live script's smoothing, 0.211 at the figures' (Part 3) |
 | C3 | The paper: every pressure stays below the energy density | Result: true at the authors' setting, margin 2.6; fails for walls sharper than about 2 m |
 | C4 | WarpFactory's sampled observer check is sufficient | Closed: it finds every failing case and the same threshold as warpax's exact check, but misses 5 to 66 percent of the violating cells at the first failing shift, 1 to 5 percent beyond it, 0.1 percent when the violation is deep; the "factor two" in depth was a normalisation, the real shortfall is 7 percent at the paper's compactness |

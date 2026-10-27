@@ -24,7 +24,7 @@ The critique's Appendix B imposes a lapse of exactly one at the shell's inner fa
 | WarpFactory's actual code | +0.095 |
 | The critique's equation (B.6) | -0.184 |
 
-The elementary objection stands either way: a fluid face against vacuum must carry zero pressure, TOV makes pressure rise inward, so an isotropic hollow fluid shell cannot be static. The paper concedes exactly this and answers with hoop stress. Source: `work/notes/02-hollow-shell.md`, `work/hollow-shell/tov_hollow.py`.
+The elementary objection stands either way: a fluid face against vacuum must carry zero pressure, TOV makes pressure rise inward, so an isotropic hollow fluid shell cannot be static. The paper concedes exactly this and answers with hoop stress. Source: `work/notes/02-hollow-shell.md`, `work/hollow-shell/tov_hollow.py`. **Update, 27 October:** asked about it, the critique's authors replied that imposing a lapse of one at the inner face is indeed an imprecision and a loss of generality, which they have removed in a revised version to appear on arXiv within weeks; they add that other mistakes in the paper remain and that the broader message of their Error 18 stands, which is also our reading.
 
 ## 3. The code does not do what the text says, in one step
 
