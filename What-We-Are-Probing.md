@@ -7,7 +7,7 @@ Every claim under test is quoted with its location in [CLAIMS.md](https://github
 | | Claim | Status |
 |---|---|---|
 | C1 | The critique: the construction is not a solution of Einstein's equations, by Appendix B | Result: the derivation imposes a condition the code never uses; the elementary objection stands and the paper concedes it. Awaiting the authors' reply |
-| C2 | The paper: radial pressure equals the input; tangential pressure spikes at the inner wall | Result: confirmed and sized, 0.194 of rho0 at the live script's smoothing, 0.212 at the figures' (Part 3) |
+| C2 | The paper: radial pressure equals the input; tangential pressure spikes at the inner wall | Result: confirmed and sized, 0.194 of rho0 at the live script's smoothing, 0.211 at the figures' (Part 3) |
 | C3 | The paper: every pressure stays below the energy density | Result: true at the authors' setting, margin 2.6; fails for walls sharper than about 2 m |
 | C4 | WarpFactory's sampled observer check is sufficient | Closed: it finds every failing case and the same threshold as warpax's exact check, but misses 5 to 66 percent of the violating cells at the first failing shift, 1 to 5 percent beyond it, 0.1 percent when the violation is deep; the "factor two" in depth was a normalisation, the real shortfall is 7 percent at the paper's compactness |
 | C5 | A shift of 0.02 satisfies all four energy conditions | Closed, both toolkits: it does, for every observer, with every margin at the noise floor; the ceiling is 0.030 to 0.033, and 0.09 to 0.10 times the compactness in general |
@@ -27,7 +27,7 @@ Every claim under test is quoted with its location in [CLAIMS.md](https://github
 
 ## Part 3, done 27 October
 
-**Do we get the paper's pictures?** The paper's Figures 4 to 10 were put next to ours from the same export: the same picture in every panel. Reading the paper's curves exactly off the PDF showed its amplitudes 1 to 11 percent above ours, growing with the sharpness of the feature, and the construction's replica traced all of it to the figures having been made with a smoothing 12 percent narrower than the published live script's, at the span ratio the paper states rather than the one the code carries. With that smoothing the replica reproduces the paper's hoop-stress spike to 0.07 percent. Details in [Findings](Findings), section 11; register row C10 added, C2 and C8 extended. Carlos's "same picture" verdict per pair is still to be entered.
+**Do we get the paper's pictures?** The paper's Figures 4 to 10 were put next to ours from the same export: the same picture in every panel. Reading the paper's curves exactly off the PDF showed the same shell (its unsmoothed inputs agree with ours to a part in ten thousand) with amplitudes 1 to 11 percent above ours, growing with the sharpness of the feature, and the construction's replica traced all of it to the figures having been made with a smoothing 12 percent narrower than the published live script's, at the span ratio the paper states rather than the one the code carries. With that smoothing the replica reproduces the paper's hoop-stress spike to 0.14 percent. Details in [Findings](Findings), section 11; register row C10 added, C2 and C8 extended. The verdict per pair is numerical, at Carlos's request; the numbers are in the repository's `comparison.xlsx`.
 
 ## Next parts
 
