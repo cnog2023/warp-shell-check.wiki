@@ -29,11 +29,11 @@ Every claim under test is quoted with its location in [CLAIMS.md](https://github
 
 **Do we get the paper's pictures?** The paper's Figures 4 to 10 were put next to ours from the same export: the same picture in every panel. Reading the paper's curves exactly off the PDF showed the same shell (its unsmoothed inputs agree with ours to a part in ten thousand) with amplitudes 1 to 11 percent above ours, growing with the sharpness of the feature, and the construction's replica traced all of it to the figures having been made with a smoothing 12 percent narrower than the published live script's, at the span ratio the paper states rather than the one the code carries. With that smoothing the replica reproduces the paper's hoop-stress spike to 0.14 percent. Details in [Findings](Findings), section 11; register row C10 added, C2 and C8 extended. The verdict per pair is numerical, at Carlos's request; the numbers are in the repository's `comparison.xlsx`.
 
-## Next parts
+## Part 4, begun 27 October
 
-- **Part 4.** The report, sent to Applied Physics, to Barzegar, Buchert and Vigneron, and to An T. Le with a comment window before anything is called finished; then a Zenodo DOI.
+**The write-up and the contact.** The draft report is in the repository ([REPORT.md](https://github.com/cnog2023/warp-shell-check/blob/main/REPORT.md)): the question, the method, the numbers of Parts 1 to 3 with their sources, our interpretation labelled as ours, the register in one table, and an empty appendix for the replies. The letters to An T. Le and to Barzegar, Buchert and Vigneron were sent on 27 October; the letter to the paper's authors goes with the draft, together with the two WarpFactory defects as issues if they agree. Two-week comment window; replies quoted verbatim only with permission; then a Zenodo DOI.
 
-## Questions we will put to the people involved
+## Questions put to the people involved (sent 27 October, except the paper's authors, pending)
 
 - To the critique's authors: is your condition a(R1) = 0 meant as a junction condition or as a normalisation? With the lapse normalised at infinity the cavity clock runs at 0.76; what remains of equation (B.6)?
 - To the paper's authors: the code's pressure step is a solid-sphere closed form rather than the integration the text describes, and your Figure 4 shows the closed form; intended as an equivalent initial guess? And your Figures 4 to 10 fit smoothing spans of 6100 and 3540 samples, ratio 1.72 as your footnote says, sampled every 2 mm through the centre, where the published W1 live script uses 7160 and 4000, ratio 1.79, on 0.2 m cells: which settings produced the figures?

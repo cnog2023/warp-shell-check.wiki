@@ -33,7 +33,7 @@ Claude Code (Anthropic's Fable model) is in the driving seat technically: it rea
 | 4 | The measurement: tangential pressure from the 1D identity and the 3D solver; smoothing sweep; compactness scan | done for the static shell |
 | 5 | Energy conditions cross-checked in both toolkits; the shift threshold | **done**: Part 1 (WarpFactory, 26 October) and Part 2 (warpax, 27 October) agree |
 | 6 | Interpretation: what material, or what motion, could supply the stress | begun (the swarm model) |
-| 7 | Report, adversarial review by all three parties, publication with a DOI | not started |
+| 7 | Report, adversarial review by all three parties, publication with a DOI | **in progress**: draft report written 27 October; two of three parties written to, the third with the draft; comment window open |
 
 The work proceeds in parts, each one session, each approved separately, so that it can stop at any point and still leave a defensible note. The full plan with gates is [PLAN.md](https://github.com/cnog2023/warp-shell-check/blob/main/PLAN.md); the dated session notes are in [work/notes](https://github.com/cnog2023/warp-shell-check/tree/main/work/notes).
 
