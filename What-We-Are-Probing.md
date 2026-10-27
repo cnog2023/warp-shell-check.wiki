@@ -39,6 +39,10 @@ Every claim under test is quoted with its location in [CLAIMS.md](https://github
 - To the paper's authors: the code's pressure step is a solid-sphere closed form rather than the integration the text describes, and your Figure 4 shows the closed form; intended as an equivalent initial guess? And your Figures 4 to 10 fit smoothing spans of 6100 and 3540 samples, ratio 1.72 as your footnote says, sampled every 2 mm through the centre, where the published W1 live script uses 7160 and 4000, ratio 1.79, on 0.2 m cells: which settings produced the figures?
 - To An T. Le: may we quote your four-sentence statement of the hollow-shell impossibility, and have you computed the anisotropy of your own reimplementation of the shell?
 
+## Investigations that led nowhere, kept on purpose
+
+- **Could the shell's mass-energy come from something other than orbiting matter?** (27 October 2026.) Seven arXiv papers Carlos had been pointed to, on energy bounds, quantum measurement of gravity, emergent gravity and gravitational-wave detection limits, were fetched, read and indexed. None offers a source: four measure gravity or measure with it, two bound what a measurement can resolve, and the emergent-gravity one changes the explanation of attraction, not the accounting of energy. The scale gaps are 49 to 58 orders of magnitude. Field energy at the shell's density would need 2e17 tesla or 6e25 volts per metre, far past where the vacuum itself breaks down, and a pure field cannot reproduce the shell's stress pattern anyway. Within known physics the material-free way to hold the shell up remains matter in orbit. Two of the seven titles on the list did not match their arXiv ids. `work/notes/11-energy-sources-reading.md`.
+
 ## What would change our mind
 
 A material model, or a swarm distribution, that supplies the measured stress at a compactness where the shift is not negligible. A flaw in the equilibrium identity or in the replica that both toolkits somehow share. A reading of the critique's Appendix B under which imposing the lapse at two radii is legitimate. We will print any of these next to the result that it changes.
