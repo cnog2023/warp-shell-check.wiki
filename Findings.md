@@ -63,7 +63,7 @@ The hoop stress scales as one over the wall width while the wall is thin, and th
 
 ## 6. The paper's remedy, quantified
 
-The paper says a material of limited strength can always be accommodated by making the shell large and less compact. Scaling the mass down at fixed geometry, the required strength-to-energy ratio settles at **0.76 times the compactness** 2GM/(Rc²). Reference ratios: steel 7e-13, graphene 6e-10. A graphene-strength shell therefore needs compactness below about 8e-10, which at the paper's 20 m radius is still 1e19 kg at nuclear density, and bringing the density down to graphene's own requires an Earth-sized, Earth-mass shell. What shift such a shell could carry is the computation running now. Source: `work/shell/compactness_scan.py`.
+The paper says a material of limited strength can always be accommodated by making the shell large and less compact. Scaling the mass down at fixed geometry, the required strength-to-energy ratio settles at **0.76 times the compactness** 2GM/(Rc²). Reference ratios: steel 7e-13, graphene 6e-10. A graphene-strength shell therefore needs compactness below about 8e-10, which at the paper's 20 m radius is still 1e19 kg at a thousandth of nuclear density, and bringing the density down to graphene's own requires an Earth-sized, Earth-mass shell. Shrinking the shell does not help: every ratio depends on the compactness alone, and the same shell scaled to half a metre needs the same strength and carries the same shift, with 3e17 kg at nuclear density. What shift such a shell could carry is the computation running now. Source: `work/shell/compactness_scan.py`.
 
 ## 7. Counter-rotating rings, taken seriously
 
@@ -76,7 +76,9 @@ Could rotation hold the shell up instead of material strength? One spinning shel
 | Support | material strength | orbital motion, up to 0.46 c at the outer wall |
 | Mass | 4.6e27 kg | the same |
 
-The authors' own stress state can be produced by a swarm only if the pressures obey a stricter condition than the one the paper checks; at their smoothing it passes with margin 0.15 while demanding particles at 0.92 c at the inner wall, and a wall a quarter sharper cannot be produced by any swarm. The inner-wall stress spike turns out to be a feature of the construction's isotropic starting guess, not of the problem. Two Jupiters orbiting at half light speed inside a 20 m shell is impossible logistics rather than impossible material; the physics becomes consistent, the engineering no closer. Source: `work/notes/06-counter-rotation.md`, `work/shell/einstein_cluster.py`.
+The authors' own stress state can be produced by a swarm only if the pressures obey a stricter condition than the one the paper checks; at their smoothing it passes with margin 0.15 while demanding particles at 0.92 c at the inner wall, and a wall a quarter sharper cannot be produced by any swarm. The inner-wall stress spike turns out to be a feature of the construction's isotropic starting guess, not of the problem. Two Jupiters orbiting at half light speed inside a 20 m shell is impossible logistics rather than impossible material; the physics becomes consistent, the engineering no closer. One more thing the numbers say: a compactness of one third means the outer radius is six times GM/c², which is exactly the innermost stable circular orbit of the shell's own mass, so the paper's outer wall sits where the swarm's outermost orbits are just barely stable, and any more compact swarm would have unstable outer orbits (a reading of the cluster literature, not a stability analysis of ours). Source: `work/notes/06-counter-rotation.md`, `work/shell/einstein_cluster.py`.
+
+![Two ways to hold up the shell: an elastic solid with hoop compression at its inner wall, and a swarm of particles in orbit](https://raw.githubusercontent.com/cnog2023/warp-shell-check/main/work/shell/matter_models.png)
 
 ## 9. How much shift the shell can carry, and how that falls with compactness
 
