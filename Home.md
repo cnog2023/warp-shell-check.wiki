@@ -6,7 +6,7 @@ In 2024 a team at Applied Physics published a warp-drive spacetime they called p
 
 This project measures it. Everything here can be rerun from the [repository](https://github.com/cnog2023/warp-shell-check).
 
-## Where things stand (26 October 2026)
+## Where things stand (27 October 2026)
 
 - The shell, built with the authors' own code at their own settings, is held up by a tangential compression of about **a fifth of its peak energy density**, concentrated in the inner wall. Two independent computations agree to one part in ten thousand. [Findings](Findings), section 4.
 - That stress is about **a billion times** beyond what the strongest known material can bear relative to its own energy density, and the paper's remedy, a larger and less compact shell, buys relief only in proportion to the compactness. [Findings](Findings), section 6.
@@ -14,7 +14,8 @@ This project measures it. Everything here can be rerun from the [repository](htt
 - A matter model that needs no material at all does exist: a swarm of orbiting particles, the continuum version of counter-rotating rings. It makes the physics consistent and the engineering no closer. [Findings](Findings), section 7.
 - The warp shift the shell can carry is **proportional to its compactness**, about a tenth of it, by three independent readings; the paper's 0.02 passes, with a ceiling of 0.030 to 0.033. Combined with the strength law, a shell made of the strongest known material could carry a shift of centimetres per second. [Findings](Findings), section 9.
 - Two defects in the authors' toolkit were found along the way: its energy-condition sampling demands a GPU, and two of its four condition maps lower indices with the wrong metric, which makes them fail about 1.5 times too early above the paper's own point. The published figures are unaffected. [Findings](Findings), section 8.
-- Next, on Carlos's word: the same conditions with warpax's exact tests. [What we are probing](What-We-Are-Probing).
+- The independent toolkit agrees, exactly: warpax's observer-free test on the same cells puts the ceiling where the authors' sampled check does, for each of the four conditions, and passes the paper's shift for every observer. The sampled check turns out to miss up to two thirds of the violating cells at the very first failing shift and almost none beyond it. [Findings](Findings), section 10.
+- Next, on Carlos's word: the paper's own figures side by side with ours (Part 3), then the write-up and the letters (Part 4). [What we are probing](What-We-Are-Probing).
 
 ![The static shell: energy density, radial and tangential pressure, with the 3D solver's dots on the 1D curve](https://raw.githubusercontent.com/cnog2023/warp-shell-check/main/work/shell/hoop_stress.png)
 

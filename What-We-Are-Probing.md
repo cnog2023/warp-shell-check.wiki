@@ -9,8 +9,8 @@ Every claim under test is quoted with its location in [CLAIMS.md](https://github
 | C1 | The critique: the construction is not a solution of Einstein's equations, by Appendix B | Result: the derivation imposes a condition the code never uses; the elementary objection stands and the paper concedes it. Awaiting the authors' reply |
 | C2 | The paper: radial pressure equals the input; tangential pressure spikes at the inner wall | Result: confirmed and sized, 0.194 of rho0 |
 | C3 | The paper: every pressure stays below the energy density | Result: true at the authors' setting, margin 2.6; fails for walls sharper than about 2 m |
-| C4 | WarpFactory's sampled observer check is sufficient | Partial: 100 directions find the threshold where 4000 do, but underestimate a violation's depth by about two; warpax's exact tests in Part 2 |
-| C5 | A shift of 0.02 satisfies all four energy conditions | Result, WarpFactory side: it does, at the noise floor; the ceiling is 0.030 to 0.033, and 0.09 to 0.10 times the compactness in general |
+| C4 | WarpFactory's sampled observer check is sufficient | Closed: it finds every failing case and the same threshold as warpax's exact check, but misses 5 to 66 percent of the violating cells at the first failing shift, 1 to 5 percent beyond it, 0.1 percent when the violation is deep; the "factor two" in depth was a normalisation, the real shortfall is 7 percent at the paper's compactness |
+| C5 | A shift of 0.02 satisfies all four energy conditions | Closed, both toolkits: it does, for every observer, with every margin at the noise floor; the ceiling is 0.030 to 0.033, and 0.09 to 0.10 times the compactness in general |
 | C9 | WarpFactory's four condition maps are evaluated consistently | Result: the Null and Weak maps use the coordinate metric where the Dominant and Strong use Minkowski; spurious violations above the paper's point, none at it |
 | C6 | The "comoving frame" obtained by a Galilean transformation is legitimate | Open; interpretive |
 | C7 | The shell is "stable" | Partial: equilibrium by construction; no stability analysis exists; what could supply the stress is the swarm question |
@@ -20,9 +20,12 @@ Every claim under test is quoted with its location in [CLAIMS.md](https://github
 
 **How much shift can the shell carry, and how does that fall with compactness?** The expectation stated here before the data was that the allowed shift falls in proportion to the compactness. It does: between 0.09 and 0.10 times the compactness at every value tested, by three independent readings, which puts a graphene-strength shell at centimetres per second. The warp shell's stress-energy is swarm-realisable exactly as far as it is Type I, so the swarm's ceiling is the same. Details in [Findings](Findings), section 9; register rows C4, C5 and the new C9 updated.
 
+## Part 2, done 27 October
+
+**Does an exact test agree with the sampled one?** warpax's S-lemma margins, every observer at once, were run on the same stress-energy at the same 57,000 cells per case, 68 cases, by two independent routes that agree to one part in 10^15. They put the first failing shift where Part 1 did, between 0.09 and 0.10 times the compactness, for each of the four conditions, and pass the paper's 0.02 for every observer. The sampled check misses cells only on the shallow rim of a violating region, 5 to 66 percent of them at the first failing shift and almost none once the violation is deep. On the way we found that the "factor two" in depth reported after Part 1 was a normalisation of WarpFactory's null vectors, and corrected it. Details in [Findings](Findings), section 10; register rows C4 and C5 closed.
+
 ## Next parts
 
-- **Part 2.** warpax's exact energy-condition tests on the same exported slices, against WarpFactory's sampled ones, and the shift threshold from both. Closes C4 and C5.
 - **Part 3.** The paper's figures 6, 8 and 9 side by side with ours. Closes the reproduction step.
 - **Part 4.** The report, sent to Applied Physics, to Barzegar, Buchert and Vigneron, and to An T. Le with a comment window before anything is called finished; then a Zenodo DOI.
 

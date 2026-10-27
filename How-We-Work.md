@@ -31,7 +31,7 @@ Claude Code (Anthropic's Fable model) is in the driving seat technically: it rea
 | 2 | Pen and paper on the hollow shell; the critique's derivation assessed | done |
 | 3 | The shell rebuilt in WarpFactory at the authors' exact configuration and exported | done; side-by-side figures pending |
 | 4 | The measurement: tangential pressure from the 1D identity and the 3D solver; smoothing sweep; compactness scan | done for the static shell |
-| 5 | Energy conditions cross-checked in both toolkits; the shift threshold | **running** (Part 1), then warpax (Part 2) |
+| 5 | Energy conditions cross-checked in both toolkits; the shift threshold | **done**: Part 1 (WarpFactory, 26 October) and Part 2 (warpax, 27 October) agree |
 | 6 | Interpretation: what material, or what motion, could supply the stress | begun (the swarm model) |
 | 7 | Report, adversarial review by all three parties, publication with a DOI | not started |
 

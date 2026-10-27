@@ -95,11 +95,43 @@ Put together with section 6, where the required strength was 0.76 times the comp
 
 ![Margins collapse onto one curve against shift over compactness; the ceiling scales with compactness](https://raw.githubusercontent.com/cnog2023/warp-shell-check/main/work/matrix/matrix_fine.png)
 
+## 10. The independent toolkit, run exactly, agrees on every point
+
+WarpFactory decides an energy condition at a grid cell by trying 100 observer directions at 10 speeds and keeping the worst. warpax, An T. Le's Python toolkit, decides it for every observer at once: in the right frame each condition becomes the question whether a 4-by-4 matrix can be made positive by one scalar, which a theorem (the S-lemma) settles without sampling anything and without any cap on observer speed. We handed warpax the same stress-energy WarpFactory had computed, at the same 57,000 cells of the central plane, for all 44 cases of the refined scan and the 24 of the coarse one, by two independent routes: the frame components directly, and the coordinate components rebuilt through WarpFactory's own tetrad, which we ported and checked. The two routes agree to one part in 10^15 of rho0, and warpax's algebraic classification of every cell agrees with our own reading from Part 1. "Exact" here means the observer problem; the stress-energy is still WarpFactory's finite-difference result on its grid, with its noise of about 1e-7 of rho0.
+
+| | WarpFactory's sampled check (Part 1) | warpax, every observer (Part 2) |
+|---|---|---|
+| The paper's shift, 0.02, all four conditions | passes, margins at the noise floor | passes, margins at the noise floor, 1.2e-7 to 2.2e-7 of rho0 |
+| First failing shift at the paper's compactness | between 0.030 and 0.033 | between 0.030 and 0.033 |
+| In units of compactness, at all four compactnesses | 0.09 to 0.10 | 0.09 to 0.10, for each of the four conditions |
+| Where it fails | | the inner wall at right angles to the shift, 12.3 m out, where the momentum density reaches half the energy density; every failing cell has lost its rest frame (Hawking-Ellis Type IV), and no cell that keeps one fails |
+
+Claims C4 and C5 are closed: the paper's shift satisfies all four conditions for every observer in both toolkits, and the ceiling is where Part 1 put it.
+
+![The central plane at the paper's shift and at the first failing one, seen by the exact check and by the sampled one](https://raw.githubusercontent.com/cnog2023/warp-shell-check/main/work/matrix/exact_maps.png)
+
+*Top row: the paper's shift. Bottom row: the first failing one. Left: the momentum density the shift adds, which peaks in the inner wall at right angles to the direction of travel. Middle: warpax's exact dominant-condition margin, red where some observer sees a violation. Right: WarpFactory's sampled map at the same cells, with the cells only the exact check catches in yellow.*
+
+**What the sampled check misses.** It never misses a failing case, but at the first failing shift the violating region is a thin rim with shallow margins, and there it misses cells:
+
+| Compactness | Cells the exact check flags at the first failing shift | Missed by WarpFactory's dominant map | Depth seen by 100 directions, as a fraction of the exact one |
+|---|---|---|---|
+| 1/3, the paper | 456 | 5 percent | 93 percent |
+| 1/10 | 156 | 20 percent | 78 percent |
+| 1/30 | 96 | 27 percent | 59 percent |
+| 1/100 | 76 | 66 percent | 44 percent |
+
+One step further up the shift the misses are 3 to 5 percent and the depth is within 4 percent; pooled over every violating case of the coarse scan, with margins up to 80 times rho0, the sampled map misses 0.13 percent of the cells. The sampled check is adequate for the pass-or-fail verdict on a case at this resolution, and not for counting cells or sizing violations near the threshold, the same order of shortfall Le reports for a different metric (93.4 percent detection at a thousand directions). The "factor two" in depth we reported in section 8 on 26 October was a normalisation of WarpFactory's null vectors, not a sampling effect; the sentence there is corrected.
+
+![Exact and sampled margins against shift over compactness, the depth of the null violation, and the miss fraction per case](https://raw.githubusercontent.com/cnog2023/warp-shell-check/main/work/matrix/exact_fine.png)
+
+Source: `work/matrix/RESULTS.md` section 7, `work/matrix/exact_conditions.py`, `work/matrix/exact_maps.py`.
+
 ## 8. Incidental findings worth recording
 
 - WarpFactory's energy-condition sampling demands a GPU as shipped (`getEvenPointsOnSphere(..., 1)`, flag hard-coded) and fails on any machine without one; a one-token shadow copy fixes it.
 - WarpFactory's Null and Weak condition maps lower the indices of the frame tensor with the coordinate metric, while its Dominant and Strong maps use the Minkowski metric, which is the consistent choice. A NumPy replica reproduces its Null map to one part in 10^16 and, with Minkowski, the spurious violations vanish. At the paper's own point the maps show no violation, so the published figures stand; above it they fail about 1.5 times too early. A one-line fix, to be reported upstream with the replica. Source: `work/matrix/verify_null_bug.py`.
-- One hundred observer directions locate the first failing shift where four thousand do, but underestimate a violation's depth by about a factor two.
+- One hundred observer directions locate the first failing shift where four thousand do. The "factor two" in depth recorded here on 26 October was WarpFactory's normalisation of its null vectors, not sampling; the real shortfall is 7 percent at the paper's compactness and large only where the violation is shallow (section 10, corrected 27 October).
 - WarpFactory needs the Parallel Computing Toolbox even on the CPU path and the Curve Fitting Toolbox for the shell; neither is in its README.
 - The authors' example runs on a "cartoon" grid, 300 by 300 cells at 0.2 m but only 5 cells deep, so only the central plane has a complete stencil. We kept that configuration so the numbers are theirs.
 - The two outermost grid cells on every line carry nonsense stresses in vacuum, the stencil artefact the authors say to drop; they are the largest numbers in the raw export.
