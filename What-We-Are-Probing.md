@@ -16,6 +16,7 @@ Every claim under test is quoted with its location in [CLAIMS.md](https://github
 | C7 | The shell is "stable" | Partial: equilibrium by construction; no stability analysis exists; what could supply the stress is the swarm question |
 | C8 | The pressure step integrates the TOV equation | Result: the code uses a solid-sphere closed form instead, and so does the paper's own Figure 4 |
 | C10 | The published live script is the configuration behind the paper's figures | Result: the figures were smoothed 12 percent less, at the ratio 1.72 the paper states rather than the code's 1.79, and sampled every 2 mm; every amplitude difference follows. A question for the authors |
+| C11 | Bobrick and Martire: flattening a drive along its motion makes it more efficient, which "likely holds" for positive-energy drives too | Result: at fixed mass, flattening the shell's cavity by 15 percent raises the shift ceiling by about 10 percent and stretching it lowers it by the same; the energy conditions cap the reshaping at 15 to 20 percent; the mass cannot fall this way at all |
 
 ## Part 1, done 26 October
 
@@ -33,6 +34,10 @@ Every claim under test is quoted with its location in [CLAIMS.md](https://github
 
 **The write-up and the contact.** The draft report is in the repository ([REPORT.md](https://github.com/cnog2023/warp-shell-check/blob/main/REPORT.md)): the question, the method, the numbers of Parts 1 to 3 with their sources, our interpretation labelled as ours, the register in one table, and an empty appendix for the replies. The letters to An T. Le and to Barzegar, Buchert and Vigneron were sent on 27 October; the letter to the paper's authors goes with the draft, together with the two WarpFactory defects as issues if they agree. Two-week comment window; replies quoted verbatim only with permission; then a Zenodo DOI.
 
+## A side question, 27 October
+
+**Does a flattened shell carry more shift?** Asked after reading Bobrick and Martire, who flatten the Alcubierre bubble and divide its energy by the flattening factor. The shell's cavity and inner wall were reshaped by axis ratios from 0.5 to 1.25 along the shift, with the exterior, and so the mass, held fixed; the energy conditions allow about 15 to 20 percent either way, and within that a 15 percent flattening buys about 10 percent of shift while a 15 percent stretch loses the same. A genuinely oblate shell with its own exterior field is a problem in Einstein's equations outside both toolkits. Details in [Findings](Findings), section 12; register row C11.
+
 ## Questions put to the people involved (sent 27 October, except the paper's authors, pending)
 
 - To the critique's authors: is your condition a(R1) = 0 meant as a junction condition or as a normalisation? With the lapse normalised at infinity the cavity clock runs at 0.76; what remains of equation (B.6)?
@@ -42,6 +47,7 @@ Every claim under test is quoted with its location in [CLAIMS.md](https://github
 ## Investigations that led nowhere, kept on purpose
 
 - **Could the shell's mass-energy come from something other than orbiting matter?** (27 October 2026.) Seven arXiv papers Carlos had been pointed to, on energy bounds, quantum measurement of gravity, emergent gravity and gravitational-wave detection limits, were fetched, read and indexed. None offers a source: four measure gravity or measure with it, two bound what a measurement can resolve, and the emergent-gravity one changes the explanation of attraction, not the accounting of energy. The scale gaps are 49 to 58 orders of magnitude. Field energy at the shell's density would need 2e17 tesla or 6e25 volts per metre, far past where the vacuum itself breaks down, and a pure field cannot reproduce the shell's stress pattern anyway. Within known physics the material-free way to hold the shell up remains matter in orbit. Two of the seven titles on the list did not match their arXiv ids. `work/notes/11-energy-sources-reading.md`.
+- **White's NASA warp papers, Bobrick and Martire, Lentz.** (27 October 2026.) Three more papers Carlos asked about, plus the 2025 paper that settles the third. White 2011 lowers the Alcubierre bubble's negative energy by thickening its wall and proposes detecting a tiny field around a capacitor ring; Bobrick and Martire is the parent of the shell paper and finds that positive energy buys only time dilation in a spherical shell, which our shift ceiling quantifies; Lentz names the literature's one ordinary-matter source for a warp geometry, a plasma with electromagnetic fields, and three groups (Santiago et al. 2022, Barzegar et al. 2026, Celmaster and Rubin 2025) have since shown that the geometry is not a solution of Einstein's equations with that source. White's 2013 slides carry the "Jupiter to Voyager" chart: within general relativity the thick wall takes a 10 m bubble at an apparent 10 c from about 1e27 to about 1e20 kg of negative mass; the rest of the fall, to about a tonne, is an extra-dimensional conjecture. None of it lowers the mass of a positive-energy shell; the one trick that transfers, flattening, is the side question above. `work/notes/12-white-bobrick-lentz-reading.md`, `work/notes/13-flattened-shell.md`.
 
 ## What would change our mind
 
