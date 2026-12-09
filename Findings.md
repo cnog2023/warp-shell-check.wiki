@@ -168,6 +168,27 @@ The energy conditions allow the cavity to be reshaped by about 15 to 20 percent 
 
 ![The shift ceiling against the cavity's axis ratio: the worst point's null margin against shift per ratio, and the pass/fail bracket per ratio with Part 1's spherical bracket dashed](https://raw.githubusercontent.com/cnog2023/warp-shell-check/main/work/oblate-shell/ceiling_vs_ratio.png)
 
+## 13. Is the shell stable? What the thin-shell version says (9 December)
+
+The paper calls its shell "stable", meaning that it is in balance. Being in balance is not the same as staying there: a pencil on its tip is in balance too. In October 2026 a short paper by Anuar Idrissov solved the simplest version of this shell exactly: all the matter in an infinitely thin wall, flat space inside, the field of a mass outside, which it calls "the simplest model of a subluminal warp drive". It builds on two earlier papers about thin walls of this kind. Three things follow for us.
+
+**A third check of our main number.** For the thin wall, the sideways squeeze it must carry follows from a formula with no simulation, and the only inputs are the mass and how slowly clocks run inside. We had measured that clock rate: 0.762. The formula then predicts that the wall's sideways pressure, added up through its thickness, is 0.078 of its energy density added up the same way. Our measurement gives 0.077. The hoop stress now rests on three routes: the equilibrium identity, the authors' own solver, and the textbook thin-shell conditions.
+
+**A second demand on the material.** For the shell to hold its radius when nudged, the wall must be stiff, and stiffness is measured by the speed of sound in it. At the paper's mass the sound speed must exceed about 0.37 of the speed of light; in general its square, as a fraction of light speed squared, must exceed about 0.24 times the compactness. We re-derived the paper's formula from scratch and it agrees to fifteen digits. Like the strength requirement of section 6 and the shift ceiling of section 9, it falls in proportion to the compactness.
+
+**A fluid wall wrinkles.** Yang, Bonga and Pan (2023) showed that a thin wall under sideways pressure is unstable to wrinkling at small scales, and Pitre, Schneider and Poisson (2026) found, by computer, a growing disturbance at every larger angular scale they tested for exactly this configuration when the wall is a fluid, in Newtonian gravity as well. The growth time is about the free-fall time, a tenth of a microsecond for a shell of this size and mass, shorter for small wrinkles, and friction does not stop it. One caveat they state themselves: an earlier study of a similar shell with a different interior found no such instability, and they believe it was missed there without showing so. The remedies those authors name are a wall with bending or shear stiffness, a solid rather than a fluid, or a wall thick enough. Our shell has the unstable combination, positive energy with sideways compression, but its wall is half its radius and its pressures are unequal, and for that case the 2023 paper says the behaviour is "currently unknown".
+
+| | Thin shell, from the formulas | Our thick shell |
+|---|---|---|
+| Sideways pressure over energy density, added up through the wall | 0.078 | 0.077 |
+| Mass per unit area | 1.58e24 kg/m² | 1.66e24 kg/m² |
+| Sound speed needed to hold the radius | above 0.37 c at the matching radius of 16.2 m | no analysis that we know of |
+| With a fluid wall | found unstable at every angular scale examined | "currently unknown" for a thick wall with unequal pressures |
+
+So the paper's "stable" rests on balance alone, the thin fluid version of its shell has been found unstable in two independent analyses, and whether a solid or thick wall escapes is open. That makes the elastic-shell question of section 7 the one that matters next. One correction to our own text came out of this: the paper's shell is about 660,000 times denser than an atomic nucleus, where one sentence of our draft report had said "nuclear density". Source: `work/notes/16-thin-shell-stability.md`, `work/stability/thin_shell_benchmark.py`.
+
+![Left: the thin-shell formula for the hoop stress with our measurement on it. Right: how stiff the wall must be for the shell to hold its radius](https://raw.githubusercontent.com/cnog2023/warp-shell-check/main/work/stability/thin_shell_benchmark.png)
+
 ## 8. Incidental findings worth recording
 
 - WarpFactory's energy-condition sampling demands a GPU as shipped (`getEvenPointsOnSphere(..., 1)`, flag hard-coded) and fails on any machine without one; a one-token shadow copy fixes it.
