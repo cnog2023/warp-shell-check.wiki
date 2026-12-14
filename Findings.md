@@ -189,6 +189,20 @@ So the paper's "stable" rests on balance alone, the thin fluid version of its sh
 
 ![Left: the thin-shell formula for the hoop stress with our measurement on it. Right: how stiff the wall must be for the shell to hold its radius](https://raw.githubusercontent.com/cnog2023/warp-shell-check/main/work/stability/thin_shell_benchmark.png)
 
+## 14. A solid wall: first look at Le's elastic shell (14 December, a short first pass)
+
+An T. Le's second paper works out a shell made of an ideal elastic solid in real equilibrium, with the same proportions as the paper's shell (inner radius half the outer one) but a hundred times less compact. Three things came out of a first, short pass.
+
+**His example runs here and gives his numbers.** We ran his published example from a copy: nine seconds, identical to twelve digits.
+
+**A properly balanced solid needs about a quarter of the peak stress.** In his shell the largest sideways pressure, as a fraction of the energy density, is 0.18 times the compactness. The paper's construction needs 0.76 at the same compactness, because it concentrates the stress at the inner wall where a solid in equilibrium spreads it. The comparison is not like for like (another density profile, one choice of material), and it changes no conclusion: graphene would then allow a compactness of about 3e-9 instead of 8e-10, still a hundred million times short of the paper's shell.
+
+**Whether a solid wall is stable is still open, and the author says so.** Le proves that his solid shell holds its radius when nudged, for weak gravity only, and that twisting disturbances cannot grow. For the shape-changing kind, the one that wrinkles thin fluid shells (section 13), he writes that stability is unresolved, and he warns that results for thin shells cannot be carried over to a thick solid without a separate derivation. That caution covers the thin-shell numbers of section 13 as well.
+
+One check on ourselves: the thin-shell formula of section 13 matches our hoop stress within one percent at every compactness we scanned, but it is 16 percent off for Le's shell. The match belongs to the paper's construction, not to thick shells in general, and we have not worked out why the two differ.
+
+Not done yet: the elastic solver at the paper's own compactness, and a figure. Source: `work/notes/17-elastic-shell-first-pass.md`, `work/elastic/`, `work/stability/thin_shell_scan.py`.
+
 ## 8. Incidental findings worth recording
 
 - WarpFactory's energy-condition sampling demands a GPU as shipped (`getEvenPointsOnSphere(..., 1)`, flag hard-coded) and fails on any machine without one; a one-token shadow copy fixes it.
