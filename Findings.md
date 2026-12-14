@@ -201,7 +201,9 @@ An T. Le's second paper works out a shell made of an ideal elastic solid in real
 
 One check on ourselves: the thin-shell formula of section 13 matches our hoop stress within one percent at every compactness we scanned, but it is 16 percent off for Le's shell. The match belongs to the paper's construction, not to thick shells in general, and we have not worked out why the two differ.
 
-Not done yet: the elastic solver at the paper's own compactness, and a figure. Source: `work/notes/17-elastic-shell-first-pass.md`, `work/elastic/`, `work/stability/thin_shell_scan.py`.
+**The same solid carries the paper's compactness, on paper.** Turning gravity up in Le's own equations, with his benchmark material unchanged, we find balanced shells up to a compactness of at least 0.47, past the paper's 1/3. Near 1/3 the wall is squeezed by about a fifth and its peak sideways pressure is about 0.09 of its energy density, less than half of the 0.19 the paper's construction needs. This is a first result that still has to be checked: our solving method is confirmed only on Le's own benchmark, the material is an idealised solid in which sound travels at 0.58 of light speed, pushed far beyond the small deformations its law was written for, and nothing in it says the shell is stable.
+
+Not done yet: that result checked and run exactly at the paper's compactness, and a figure. Source: `work/notes/17-elastic-shell-first-pass.md`, `work/elastic/`, `work/stability/thin_shell_scan.py`.
 
 ## 8. Incidental findings worth recording
 
