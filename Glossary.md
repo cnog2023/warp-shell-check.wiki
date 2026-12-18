@@ -6,7 +6,11 @@
 
 **Energy conditions.** Rules about what ordinary matter can do, each a statement that some combination of energy density and pressures is never negative. Four are used here. Null: light rays always see non-negative energy. Weak: every observer measures non-negative energy density. Dominant: the weak condition plus the requirement that energy never flows faster than light, which in practice means every pressure is smaller in magnitude than the energy density. Strong: gravity attracts. The Alcubierre drive violates all of them; the 2024 shell was claimed to satisfy all of them.
 
-**Trace energy condition.** A stricter rule than the dominant one: the sum of the three pressures stays below the energy density. It is exactly the condition for the matter to be a swarm of ordinary particles moving slower than light, which is why it appears in the counter-rotation analysis.
+**Trace energy condition.** A stricter rule than the dominant one: the sum of the three pressures stays below the energy density. It is one of the two conditions for the matter to be a swarm of ordinary particles moving slower than light, which is why it appears in the counter-rotation analysis; the other is that the matter pushes in every direction and never pulls (corrected 18 December 2026, when we found that our test had left the second one out).
+
+**Frame dragging.** Moving matter drags space along with it, a little: clocks and light near it are affected by the direction of its motion. The shift inside the 2024 shell is frame dragging by matter circulating in the wall, and the difference in travel time between light sent with it and against it is how it shows.
+
+**Stationary spacetime.** A spacetime that does not change in time when described from a suitable frame. The shell with its constant shift is one; so is a warp bubble moving at a constant speed below light speed. In such a spacetime nothing is transported: it describes an object at rest or in uniform motion.
 
 **Lapse and shift.** Two pieces of the metric in the "3+1" view. The lapse is how fast clocks run compared with coordinate time; the shift is how the spatial grid slides from one instant to the next. Alcubierre's drive is pure shift; the 2024 shell adds a shift inside a massive shell.
 
