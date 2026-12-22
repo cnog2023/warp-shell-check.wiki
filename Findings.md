@@ -340,6 +340,26 @@ Limits: one prescribed history of one shell, with no rocket, no exhaust and no m
 
 ![Left: the shell gaining speed, with a loose body in the cabin that stays put if the shift grows in step and falls back without it. Middle: the change of position of a loose body in the cabin during a fast push: it falls back three metres without the shift and stays with the shift growing in step or, at the centre, with the clock rates tilted. Right: the power of an ideal light rocket against the push, 35 billion Suns at one gravity](https://raw.githubusercontent.com/cnog2023/warp-shell-check/main/work/pushed-shell/pushed_shell.png)
 
+## 19. The field around a shell pushed by its own light (22 December, a first pass)
+
+Section 18 pushed the shell in a history that had no rocket in it, and found the push arriving through empty space as a stress that ordinary matter cannot supply. The paper says of a rocket-like solution that the metric for it "has not been done in detail before beyond simple photon rockets". We took the simple photon rocket and put in the shell's mass.
+
+**What is put in.** Kinnersley's photon rocket (1969): an exact solution of Einstein's equations for a body of any mass, on any path, that is pushed by the light it gives off. We use it as the field outside the shell and nothing more. We wrote the solution down as we remember it from the literature and did not read the original papers, so it stands on our own verification: by algebra it solves Einstein's equations with outgoing light as the only content of space, and the second toolkit confirms that to 15 digits for a body accelerated in two directions while its mass changes.
+
+**Outside there is only light.** The space around the body holds light streaming outward and nothing else. The light is treated as rays leaving the body's centre, not as a full electromagnetic field. Added up over all directions, it carries off exactly the momentum the body gains. So the stress that section 18's history asked of empty space belongs to that prescription, not to pushing a body of this mass, as far as the space outside goes.
+
+**The price: three times the fuel of a perfect beam.** In this solution the light goes out in all directions, most of it backward. Its energy density is nowhere negative only if the body turns mass into light at three times the rate of a perfectly directed beam, or faster. Below that rate the solution needs negative energy in a cone ahead of the body. For a gain of 3.4 percent of light speed, one use of the paper's shift in section 18's history, that is 83.5 Earth masses of fuel, 10.9 percent of the shell's mass, against 26.9 Earth masses for a perfect beam. The factor three belongs to this solution's pattern of light, not to rockets in general; we did not look for an exact solution with a better directed exhaust. The perfect beam's figure is plain momentum balance, not a solution of Einstein's equations. Either way the body loses about a tenth of its mass during the push, so it is not the paper's shell of fixed mass.
+
+**The scale of the light.** At one Earth gravity the least rate is 4 × 10^37 watts, the output of 105 billion Suns. Where the paper's wall ends, 20 metres from the centre, that is a flux a black body would give off at about 20 billion kelvin (21.5 for someone standing there, 19 as counted from far away). This is a scale, not a model of the wall.
+
+**What this does not say.** It is the field outside only. Which wall gives off this light and carries the push, what passengers in the cabin feel, and what the shift adds are open.
+
+**How it was checked.** The solution by algebra in coordinates that move with the body, and by the second toolkit's exact differentiation in ordinary coordinates, at 400 points, above and below the threshold rate; below it both find the negative energy density at the same 124 points. Fuel, power and temperature are arithmetic from the shell's mass. An independent check by a fresh agent ran before publication. It derived the solution again with its own code and found no wrong sign, formula or number. It corrected how the light's density near the shell was stated (we had given it as counted from far away, a third less than someone standing there measures) and several wordings. The list is in the note, section 9.
+
+Limits: a first pass; the field outside only; one exact solution with one pattern of light; no wall, no cabin, no shift; gravitational radiation not examined. Source: `work/notes/22-pushed-by-its-own-light.md`, `work/photon-rocket/`.
+
+![Left: the shell with the light it gives off drawn around it, most of it backward and none straight ahead, while the shell gains speed. Right: fuel for a gain of 3.4 percent of light speed, 26.9 Earth masses for a perfectly directed beam and 83.5 for this exact solution](https://raw.githubusercontent.com/cnog2023/warp-shell-check/main/work/photon-rocket/photon_rocket.png)
+
 ## 8. Incidental findings worth recording
 
 - WarpFactory's energy-condition sampling demands a GPU as shipped (`getEvenPointsOnSphere(..., 1)`, flag hard-coded) and fails on any machine without one; a one-token shadow copy fixes it.
